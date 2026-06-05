@@ -1,0 +1,7 @@
+target/
+bin/
+lib/
+.DS_Store
+__MACOSX/
+*.dylib
+.vscode/
